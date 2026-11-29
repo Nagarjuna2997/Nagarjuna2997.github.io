@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CueVanta guide: permissions, AI, Knowledge and shortcuts</title>
+  <meta name="description" content="How to set up CueVanta and use it on a call: the two macOS permissions and why they're needed, choosing an AI step by step, adding your resume, keyboard shortcuts and the floating window.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F8F9" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CueVanta">
+  <meta property="og:title" content="CueVanta guide">
+  <meta property="og:description" content="Set up CueVanta and use it on a call, step by step.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#privacy">Privacy</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-nav" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+        <details class="nav-menu">
+          <summary><span class="visually-hidden">Menu</span><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></summary>
+          <ul class="nav-menu-list" role="list">
+            <li><a href="index.html#how">How it works</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#privacy">Privacy</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container center">
+        <img class="page-icon" src="assets/icon-256.png" width="96" height="96" alt="">
+        <h1 class="display-sm" id="page-title">Set up CueVanta <span class="tone">and use it on a call.</span></h1>
+        <p class="lead">The two permissions, choosing an AI, adding your resume, the floating window and the shortcuts, step by step.</p>
+        <nav aria-label="On this page">
+          <ul class="toc" role="list">
+            <li><a href="#permissions">Permissions</a></li>
+            <li><a href="#ai">Choose your AI</a></li>
+            <li><a href="#knowledge">Knowledge</a></li>
+            <li><a href="#session">Start a session</a></li>
+            <li><a href="#in-call">In the call</a></li>
+            <li><a href="#shortcuts">Shortcuts</a></li>
+            <li><a href="#after">After the call</a></li>
+            <li><a href="#help">Help</a></li>
+          </ul>
+        </nav>
+      </div>
+    </section>
+
+    <div class="page-body">
+      <div class="container">
+
+        <section class="page-section" id="permissions" aria-labelledby="permissions-title">
+          <h2 id="permissions-title">Allow two permissions</h2>
+          <p class="lead">CueVanta needs two macOS permissions to hear both sides of a call. Audio is transcribed on your Mac and never leaves it.</p>
+          <div class="perm-grid">
+            <div class="panel perm">
+              <h3>Microphone</h3>
+              <p class="why"><strong>Why:</strong> so CueVanta can transcribe your side of the conversation and follow what you've said. Your lines show as “Me”.</p>
+            </div>
+            <div class="panel perm">
+              <h3>Screen &amp; System Audio Recording</h3>
+              <p class="why"><strong>Why:</strong> so CueVanta can hear the other people through your Mac's audio, which macOS keeps under this permission. Their lines show as “Them”. On macOS 14 it's called Screen Recording.</p>
+              <p>CueVanta reads your screen only when you ask it to, with Analyze Screen.</p>
+            </div>
+          </div>
+          <div class="prose">
+            <ol>
+              <li>The first time you open CueVanta, the welcome guide asks for both. Later, you'll find them in <strong>Setup</strong> in the CueVanta window.</li>
+              <li>Click <strong>Request Access</strong> for each one, then turn CueVanta on in System Settings.</li>
+              <li>For Screen &amp; System Audio Recording, click <strong>Quit &amp; Reopen</strong> when macOS asks, or <strong>Reopen CueVanta</strong> in Setup.</li>
+            </ol>
+            <p>While you're in Setup, run <strong>Audio Check</strong> to see both input levels, and the <strong>Hiding from Screen Sharing</strong> test to see whether the floating window stays out of captures on your Mac.</p>
+          </div>
+          <figure class="figure-wide">
+            <img src="assets/setup.png" width="1960" height="1280" loading="lazy" decoding="async" alt="CueVanta's Setup page: Ready for meetings, with Microphone and Screen &amp; System Audio Recording both allowed and the Base English speech model downloaded.">
+            <figcaption>Setup, with both permissions allowed.</figcaption>
+          </figure>
+        </section>
+
+        <section class="page-section" id="ai" aria-labelledby="ai-title">
+          <h2 id="ai-title">Choose your AI</h2>
+          <p class="lead">Click the CueVanta icon in the menu bar, choose Settings…, and open the AI tab. Choose a provider, then follow its steps.</p>
+          <div class="guide-grid">
+            <div class="panel provider">
+              <h3>Ollama (local)</h3>
+              <span class="tag">Free · on your Mac · the default</span>
+              <p>The AI runs on your Mac, so nothing leaves it, and there's no daily limit. It's already selected, so there's nothing to change in CueVanta.</p>
+              <ol>
+                <li>Install Ollama from <a href="https://ollama.com/download">ollama.com/download</a>, or with Homebrew in Terminal:<pre><code>brew install ollama</code></pre></li>
+                <li>Start it: open the Ollama app, or run <code>ollama serve</code> in Terminal and leave that window open. To keep it running in the background, use <code>brew services start ollama</code>.</li>
+                <li>Download a model in a second Terminal window:<pre><code>ollama pull llama3.2</code></pre></li>
+                <li>In Settings › AI, click <strong>Check Again</strong>.</li>
+              </ol>
+            </div>
+            <div class="panel provider">
+              <h3>OpenRouter (free models)</h3>
+              <span class="tag">Free models · free key</span>
+              <p>No install. Free models only is on by default, so nothing is charged.</p>
+              <ol>
+                <li>Create a free account and an API key at <a href="https://openrouter.ai/keys">openrouter.ai/keys</a>.</li>
+                <li>In Settings › AI › Provider, choose <strong>OpenRouter (free models)</strong>.</li>
+                <li>Paste the key into <strong>API key</strong> and click <strong>Save</strong>. CueVanta picks a fast free model for you.</li>
+              </ol>
+              <p>Free models allow 50 requests a day, or 1,000 a day once you've bought $10 of credits, and 20 a minute. Each answer is one request, and Settings › AI shows how many are left today. OpenRouter passes each request to the company that runs the model, and some free models may keep what you send, so use Ollama for confidential calls.</p>
+            </div>
+            <div class="panel provider">
+              <h3>Claude, ChatGPT or Gemini</h3>
+              <span class="tag">Your own key · billed by the provider</span>
+              <ol>
+                <li>Create an API key with the provider: Anthropic for Claude, OpenAI for ChatGPT, or Google AI Studio for Gemini.</li>
+                <li>In Settings › AI › Provider, choose <strong>Claude (Anthropic)</strong>, <strong>ChatGPT (OpenAI)</strong> or <strong>Gemini (Google)</strong>.</li>
+                <li>Paste the key into <strong>API key</strong> and click <strong>Save</strong>.</li>
+              </ol>
+              <p>The key is kept in your Mac's Keychain, and the provider bills you for what you use. If you paste a key from a different provider, CueVanta tells you before saving it.</p>
+            </div>
+            <div class="panel provider">
+              <h3>Your own server</h3>
+              <span class="tag">LM Studio · llama.cpp</span>
+              <ol>
+                <li>Start your server, such as LM Studio or llama.cpp's llama-server.</li>
+                <li>In Settings › AI › Provider, choose <strong>OpenAI-compatible server (LM Studio, llama.cpp)</strong>.</li>
+                <li>Enter its <strong>Server address</strong>, then pick the model. LM Studio uses <code>http://localhost:1234/v1</code> and llama-server uses <code>http://localhost:8080/v1</code>.</li>
+              </ol>
+              <p>A server on this Mac keeps everything on your Mac. With another computer's address, the conversation goes to that computer.</p>
+            </div>
+          </div>
+          <div class="figure-pair">
+            <figure class="figure-wide">
+              <img src="assets/settings-openrouter.png" width="1120" height="1056" loading="lazy" decoding="async" alt="Settings, AI tab: the Provider menu set to OpenRouter (free models), a note on what is sent with each request, and the first steps to get a free key.">
+              <figcaption>Settings › AI: choose the provider.</figcaption>
+            </figure>
+            <figure class="figure-wide">
+              <img src="assets/settings-ai.png" width="1120" height="1056" loading="lazy" decoding="async" alt="Settings, AI tab, further down: the API key field with Save, the automatically chosen model, and the Free models only switch turned on.">
+              <figcaption>Paste the key, click Save, and keep Free models only on.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="page-section" id="knowledge" aria-labelledby="knowledge-title">
+          <h2 id="knowledge-title">Add your resume and the job description</h2>
+          <p class="lead">Answers about your own experience can only use what CueVanta knows about you. Knowledge is where that goes.</p>
+          <div class="prose">
+            <ol>
+              <li>Open <strong>Knowledge</strong> in the CueVanta window.</li>
+              <li>Click <strong>Import…</strong> to add PDF, Word (.docx), text or Markdown files, or drag them into the window.</li>
+              <li>Click <strong>New Note…</strong> to write your own notes, such as talking points.</li>
+            </ol>
+            <p>CueVanta indexes everything on your Mac, and each answer uses the parts that match the question. Everything in Knowledge is used automatically: New Session starts with every item ticked, so untick anything a session shouldn't use. Each answer shows which documents it drew on.</p>
+            <p>STAR answers always bring in the closest parts of your resume, and so do questions about you, such as “Tell me about yourself”, in every format. The story uses your real details instead of blanks like “[company]”.</p>
+          </div>
+          <p class="tip"><strong>Better matching:</strong> the built-in search model works offline. If Ollama has nomic-embed-text installed, CueVanta can use it to find the right passage when a question is worded differently from your documents.</p>
+          <figure class="figure-wide">
+            <img src="assets/knowledge.png" width="1960" height="1280" loading="lazy" decoding="async" alt="CueVanta's Knowledge page with a job description for a Senior iOS Engineer at Acme Travel and a resume, the search model set to Built-in, and the New Note and Import buttons.">
+            <figcaption>Knowledge, with a job description and a resume.</figcaption>
+          </figure>
+        </section>
+
+        <section class="page-section" id="session" aria-labelledby="session-title">
+          <h2 id="session-title">Start a session</h2>
+          <ol class="num-steps" role="list">
+            <li><strong>Click New Session on Home.</strong><p>It's also in the menu bar menu.</p></li>
+            <li><strong>Pick a profile.</strong><p>Job interview asks for the role, the company and your years of experience. General knowledge answers quiz questions. Team meeting, or any custom profile, follows your own instructions. Each profile has its own default format, documents and model.</p></li>
+            <li><strong>Check the Knowledge items.</strong><p>All of them start ticked. Untick any this session shouldn't use.</p></li>
+            <li><strong>Choose the answer format.</strong><p>Short, Detailed, STAR or Technical. You can switch during the call too.</p></li>
+            <li><strong>Leave Answer questions automatically on.</strong><p>An answer then starts as soon as the other side finishes a question.</p></li>
+            <li><strong>Click Start Session.</strong><p>Listening begins, and the floating window opens.</p></li>
+          </ol>
+          <figure class="figure-wide">
+            <img src="assets/home.png" width="1960" height="1280" loading="lazy" decoding="async" alt="Home in the CueVanta window: the New Session button, a note that the speech model is on this Mac, and a list of recent Job interview sessions.">
+            <figcaption>Home, with the New Session button.</figcaption>
+          </figure>
+        </section>
+
+        <section class="page-section" id="in-call" aria-labelledby="in-call-title">
+          <h2 id="in-call-title">Use the floating window in a call</h2>
+          <p class="lead">Join your call as usual. The CueVanta window steps aside, and the floating window shows the session: the transcript on the left, suggested answers on the right, and a question box at the bottom.</p>
+          <ul class="list-plain" role="list">
+            <li><strong>Me and Them</strong>“Me” lines are what your microphone hears. “Them” lines come from your Mac's audio.</li>
+            <li><strong>Answers by themselves</strong>When the other side finishes a question, a suggested answer streams in on the right.</li>
+            <li><strong>Four formats</strong>Switch between Short, Detailed, STAR and Technical at any time, or press <kbd>⌥⌘T</kbd>. Technical writes code only for a coding problem; other questions get an answer you can say.</li>
+            <li><strong>Answer Now</strong>Click Answer Now, or press <kbd>⌥⌘↩</kbd> from any app, to answer the latest question CueVanta heard.</li>
+            <li><strong>Your own question</strong>Type it in the box and press Return, or click Send.</li>
+            <li><strong>Analyze Screen</strong>Press <kbd>⌥⌘G</kbd> to read the screen under the pointer, such as a coding problem, a multiple-choice question or a slide, and answer it. Models that read images get the screenshot too, unless you turn off Send screenshots to models that can read images in Settings › AI.</li>
+            <li><strong>Size and opacity</strong>Collapse the window to a compact bar, set its opacity, or turn on click-through (<kbd>⌥⌘K</kbd>) so your clicks go to the app underneath.</li>
+            <li><strong>Pause and stop</strong>Pause and resume listening, or click Stop to end the session. Stop also closes the floating window.</li>
+            <li><strong>Closed the window?</strong>Choose Show Floating Window in the menu bar menu, or press <kbd>⌥⌘O</kbd>. The session keeps running even if you close the main CueVanta window.</li>
+          </ul>
+          <p class="tip"><strong>Tip:</strong> wear headphones. Otherwise your microphone also hears the other side through your speakers.</p>
+        </section>
+
+        <section class="page-section" id="shortcuts" aria-labelledby="shortcuts-title">
+          <h2 id="shortcuts-title">Keyboard shortcuts</h2>
+          <p class="lead">They work from any app. Change or clear any of them in Settings › Hotkeys; the ⌘ button in the floating window lists them too.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Keyboard shortcuts">
+            <table class="keys-table">
+              <caption class="visually-hidden">Default keyboard shortcuts</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Action</th>
+                  <th scope="col">Shortcut</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Start or stop listening</th><td><kbd>⌥⌘L</kbd></td></tr>
+                <tr><th scope="row">Answer now</th><td><kbd>⌥⌘↩</kbd></td></tr>
+                <tr><th scope="row">Analyze the screen</th><td><kbd>⌥⌘G</kbd></td></tr>
+                <tr><th scope="row">Show or hide the floating window</th><td><kbd>⌥⌘O</kbd></td></tr>
+                <tr><th scope="row">Switch the answer format</th><td><kbd>⌥⌘T</kbd></td></tr>
+                <tr><th scope="row">Click-through on or off</th><td><kbd>⌥⌘K</kbd></td></tr>
+                <tr><th scope="row">Previous answer</th><td><kbd>⌥⌘[</kbd></td></tr>
+                <tr><th scope="row">Next answer</th><td><kbd>⌥⌘]</kbd></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="section-note">⌥ is Option, ⌘ is Command and ↩ is Return.</p>
+        </section>
+
+        <section class="page-section" id="after" aria-labelledby="after-title">
+          <h2 id="after-title">After the call</h2>
+          <div class="prose">
+            <p>Click <strong>Stop</strong> and CueVanta saves the session; nothing pops up on screen. Open CueVanta afterwards, from the Dock or with Open CueVanta in the menu bar, and History shows the session you just finished:</p>
+            <ul>
+              <li>the transcript;</li>
+              <li>every answer, with pinned ones first;</li>
+              <li>insights, such as your share of the talking and your filler words;</li>
+              <li>a summary written by your AI.</li>
+            </ul>
+            <p>Click <strong>Export Markdown…</strong> or <strong>Copy as Markdown</strong> to keep a copy anywhere. To skip the summary, turn off <strong>Summarize each session when it ends</strong> in Settings › Privacy.</p>
+          </div>
+        </section>
+
+        <section class="page-section" id="help" aria-labelledby="help-title">
+          <h2 id="help-title">If something's off</h2>
+          <ul class="list-plain" role="list">
+            <li><strong>No “Them” lines in the transcript</strong>In Setup, Screen &amp; System Audio Recording should say Allowed. If it doesn't, click Request Access, turn CueVanta on in System Settings and click Reopen CueVanta. Then run Audio Check while a video plays in another app.</li>
+            <li><strong>“Ollama isn't running”</strong>Open the Ollama app, or run <code>ollama serve</code> in Terminal and leave the window open. If the model is missing, run <code>ollama pull llama3.2</code>. Then click Check Again in Settings › AI.</li>
+            <li><strong>CueVanta isn't listed in System Settings</strong>macOS lists an app only after it asks for access. Open Setup in CueVanta and click Request Access: that adds CueVanta to the list and opens the right page.</li>
+            <li><strong>The first session takes a while to start</strong>The first time, CueVanta downloads the speech model and prepares it for your Mac. That happens once per model, and again after a macOS update.</li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+          <p>A free Mac app that transcribes both sides of your calls on your Mac and suggests what to say next.</p>
+        </div>
+        <nav class="footer-col" aria-label="Product">
+          <h2>Product</h2>
+          <ul role="list">
+            <li><a href="download.html">Download</a></li>
+            <li><a href="guide.html" aria-current="page">Guide</a></li>
+            <li><a href="changelog.html">Changelog</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal">
+          <h2>Legal</h2>
+          <ul role="list">
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="terms.html#responsible-use">Responsible use</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CueVanta</p>
+        <p>For macOS 14 or later on Apple Silicon.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

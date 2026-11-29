@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Changelog · CueVanta</title>
+  <meta name="description" content="What changed in each version of CueVanta, from 1.0.0 to 1.0.4, newest first.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F8F9" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CueVanta">
+  <meta property="og:title" content="CueVanta changelog">
+  <meta property="og:description" content="What changed in each version of CueVanta.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#privacy">Privacy</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-nav" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+        <details class="nav-menu">
+          <summary><span class="visually-hidden">Menu</span><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></summary>
+          <ul class="nav-menu-list" role="list">
+            <li><a href="index.html#how">How it works</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#privacy">Privacy</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container center">
+        <img class="page-icon" src="assets/icon-256.png" width="96" height="96" alt="">
+        <h1 class="display-sm" id="page-title">What's new <span class="tone">in CueVanta.</span></h1>
+        <p class="lead">Every version, newest first. To update, download the latest version and drag it into Applications; your sessions, Knowledge, settings and keys stay as they are.</p>
+      </div>
+    </section>
+
+    <div class="page-body">
+      <div class="container narrow">
+
+        <article class="release is-latest" aria-labelledby="1-0-4">
+          <div class="release-head">
+            <h2 id="1-0-4"><a href="#1-0-4">CueVanta 1.0.4</a></h2>
+            <span class="badge">Latest</span>
+            <p class="updated"><time datetime="2026-11-28">November 28, 2026</time></p>
+          </div>
+          <h3>The floating window</h3>
+          <ul>
+            <li>The transcript always stays on the left of the answers: the window can't be made too narrow for its two columns, and a window saved narrower before is widened when it opens.</li>
+          </ul>
+          <h3>Clear AI messages for every provider</h3>
+          <ul>
+            <li>Settings › AI explains each problem once, in plain words, with the next step and a button that takes you to the fix, such as creating a key or adding credit.</li>
+            <li>A key for the wrong provider is caught before it's saved.</li>
+            <li>CueVanta now names problems it used to miss: no credit or quota left, a key with restricted permissions, a region the provider doesn't serve, a model outside the free tier, a server that isn't an AI server, and a saved key macOS didn't let it open.</li>
+            <li>The Ollama steps explain Terminal, how to keep Ollama running in the background, and tell a wrong address apart from Ollama not running or not installed.</li>
+            <li>New Session, the menu bar and the floating window say when answers can't be written yet, before a call starts.</li>
+            <li>The local-server option is now called OpenAI-compatible server (LM Studio, llama.cpp), so it isn't mistaken for ChatGPT.</li>
+          </ul>
+          <h3>Fixes</h3>
+          <ul>
+            <li>An unusual “retry after” reply from a provider could crash CueVanta. It no longer does.</li>
+            <li>The idle floating window no longer points to the removed Live Session page.</li>
+          </ul>
+        </article>
+
+        <article class="release" aria-labelledby="1-0-3">
+          <div class="release-head">
+            <h2 id="1-0-3"><a href="#1-0-3">CueVanta 1.0.3</a></h2>
+            <p class="updated"><time datetime="2026-11-27">November 27, 2026</time></p>
+          </div>
+          <h3>Technical answers the question you were asked</h3>
+          <ul>
+            <li>Technical writes code only for a coding problem. “Tell me about yourself”, small talk, questions about you and “Tell me about a time…” now get an answer you can just say, with no made-up code.</li>
+            <li>“Tell me about yourself” and other questions about you use your resume from Knowledge in every format, not only STAR.</li>
+            <li>The AI can't look anything up online, so a live detail such as today's weather comes with a blank for you to fill in.</li>
+          </ul>
+        </article>
+
+        <article class="release" aria-labelledby="1-0-2">
+          <div class="release-head">
+            <h2 id="1-0-2"><a href="#1-0-2">CueVanta 1.0.2</a></h2>
+            <p class="updated"><time datetime="2026-11-27">November 27, 2026</time></p>
+          </div>
+          <h3>A clearer floating window</h3>
+          <ul>
+            <li>The transcript is on the left and the suggested answers are on the right, each with a title.</li>
+            <li>The window opens 720 points wide.</li>
+            <li>Answer Now sits at the bottom, and <kbd>⌥⌘↩</kbd> answers the last question from any app. Type your own question and press Return, or click Send.</li>
+          </ul>
+          <h3>Your resume is used</h3>
+          <ul>
+            <li>Everything in Knowledge is used automatically, and New Session starts with every item ticked.</li>
+            <li>STAR answers always bring in the closest parts of your resume, so you get your real story instead of blanks like “[company]”.</li>
+          </ul>
+        </article>
+
+        <article class="release" aria-labelledby="1-0-1">
+          <div class="release-head">
+            <h2 id="1-0-1"><a href="#1-0-1">CueVanta 1.0.1</a></h2>
+            <p class="updated"><time datetime="2026-11-27">November 27, 2026</time></p>
+          </div>
+          <h3>Updates</h3>
+          <ul>
+            <li>Check for Updates… in the CueVanta menu, the menu bar and Settings › General, plus a daily check you can turn off. Only the app's name and version are sent.</li>
+          </ul>
+          <h3>The floating window is the session</h3>
+          <ul>
+            <li>Closing the main window no longer affects a session: the floating window stays up and keeps listening.</li>
+            <li>Stop ends the session and closes the floating window. The main window no longer pops up by itself.</li>
+            <li>Open CueVanta after a call and it shows the session you just finished in History.</li>
+          </ul>
+          <h3>Fixes</h3>
+          <ul>
+            <li>CueVanta no longer crashes when VoiceOver or another accessibility tool reads a Knowledge item.</li>
+          </ul>
+        </article>
+
+        <article class="release" aria-labelledby="1-0-0">
+          <div class="release-head">
+            <h2 id="1-0-0"><a href="#1-0-0">CueVanta 1.0.0</a></h2>
+            <p class="updated"><time datetime="2026-11-26">November 26, 2026</time></p>
+          </div>
+          <h3>First release</h3>
+          <ul>
+            <li>A live transcript of both sides: your microphone, and the other people through your Mac's audio.</li>
+            <li>Suggested answers when the other side asks a question, as Short, Detailed, STAR or Technical, plus Answer Now and your own typed questions.</li>
+            <li>A floating window that is the whole session view, with adjustable opacity and size, a compact mode and click-through.</li>
+            <li>Knowledge: your resume, the job description and notes (PDF, Word, text or Markdown) ground the answers.</li>
+            <li>Analyze Screen reads your screen, such as a coding question, and answers it.</li>
+            <li>Interview, Trivia and Custom profiles.</li>
+            <li>History with summaries, insights and Markdown export.</li>
+            <li>Global keyboard shortcuts.</li>
+            <li>No account and no telemetry, and it works offline with Ollama.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+          <p>A free Mac app that transcribes both sides of your calls on your Mac and suggests what to say next.</p>
+        </div>
+        <nav class="footer-col" aria-label="Product">
+          <h2>Product</h2>
+          <ul role="list">
+            <li><a href="download.html">Download</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="changelog.html" aria-current="page">Changelog</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal">
+          <h2>Legal</h2>
+          <ul role="list">
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="terms.html#responsible-use">Responsible use</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CueVanta</p>
+        <p>For macOS 14 or later on Apple Silicon.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

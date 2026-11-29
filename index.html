@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CueVanta: live transcript and suggested answers on your Mac</title>
+  <meta name="description" content="CueVanta is a free Mac app that transcribes both sides of your interviews and meetings on your Mac and suggests what to say next in a floating window. No account, no telemetry.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F8F9" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CueVanta">
+  <meta property="og:title" content="CueVanta: live transcript and suggested answers on your Mac">
+  <meta property="og:description" content="A free Mac app that transcribes both sides of your call on your Mac and suggests what to say next. No account.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-nav" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+        <details class="nav-menu">
+          <summary><span class="visually-hidden">Menu</span><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></summary>
+          <ul class="nav-menu-list" role="list">
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- 1. Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="chip"><span class="dot" aria-hidden="true"></span>Free for Mac · No account</p>
+        <h1 class="display" id="hero-title">Both sides of the call, transcribed. <span class="tone">What to say next, suggested.</span></h1>
+        <p class="lead">CueVanta listens on your Mac, transcribes you and the other side, and suggests answers in a floating window you can glance at while you talk.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-xl" href="https://github.com/Nagarjuna2997/Nagarjuna2997.github.io/releases/download/v1.0.4/CueVanta-1.0.4.dmg" download data-download="hero-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download for Mac</a>
+          <a class="btn btn-secondary btn-xl" href="#how">See how it works</a>
+        </div>
+        <p class="caption"><span>Version 1.0.4</span>&nbsp;· <span>macOS 14 or later</span>&nbsp;· <span>Apple Silicon</span>&nbsp;· <span>9.3 MB</span></p>
+        <p class="dl-status" id="hero-dl" role="status"></p>
+
+        <div class="hero-visual">
+          <div class="mock" role="img" aria-label="Example of the CueVanta floating window in a job interview. On the left, the transcript: the interviewer asks about a release that didn't go to plan. On the right, a suggested answer in STAR format, drawn from the candidate's resume. At the bottom, a box for typed questions and the Answer Now button.">
+            <div class="mock-bar">
+              <div class="mock-lights"><span></span><span></span><span></span></div>
+              <div class="mock-title">CueVanta <span class="mock-live">Listening</span></div>
+              <div class="mock-formats"><span>Short</span><span>Detailed</span><span class="is-on">STAR</span><span>Technical</span></div>
+            </div>
+            <div class="mock-body">
+              <div class="mock-col">
+                <div class="mock-heading">Transcript</div>
+                <div class="mock-line mock-hide-sm"><span class="mock-who them">Them</span><p>Thanks for making time, Alex. I lead the mobile team at Acme Travel.</p></div>
+                <div class="mock-line mock-hide-sm"><span class="mock-who me">Me</span><p>Glad to be here. The booking app is what drew me to the role.</p></div>
+                <div class="mock-line is-question"><span class="mock-who them">Them</span><span class="mock-tag">Question</span><p>Tell me about a release that didn't go to plan.</p></div>
+              </div>
+              <div class="mock-col">
+                <div class="mock-heading">Suggested answers</div>
+                <div class="mock-answer">
+                  <div class="mock-answer-head"><span class="mock-answer-q">A release that didn't go to plan</span><span class="mock-chip">STAR</span></div>
+                  <dl class="mock-star">
+                    <dt>Situation</dt>
+                    <dd>A release of our booking app crashed at launch for some iOS 15 users during a holiday sale.</dd>
+                    <dt>Task</dt>
+                    <dd>I owned the release, so stopping the damage was on me.</dd>
+                    <dt>Action</dt>
+                    <dd>I paused the phased rollout, shipped a fix the same day and added launch tests on older devices.</dd>
+                    <dt>Result</dt>
+                    <dd>Crash-free sessions were back above 99.8% within two days.</dd>
+                  </dl>
+                  <div class="mock-source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M13 4h5.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg>From Knowledge: Resume - Alex Rivera</div>
+                </div>
+              </div>
+            </div>
+            <div class="mock-foot">
+              <span class="mock-ask"><span>Type a question, then press Return</span><span class="mock-caret"></span></span>
+              <span class="mock-now">Answer Now <span class="keys">⌥⌘↩</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Your AI, your choice -->
+    <section class="section" id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Your AI</p>
+          <h2 class="h2" id="ai-title">Free on your Mac, <span class="tone">or the AI you already use.</span></h2>
+          <p class="lead">CueVanta writes its answers with the AI you pick. Start free with Ollama on your Mac or OpenRouter's free models, or bring your own key or server.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card ai-card is-default" data-reveal>
+            <div class="ai-top"><span class="badge">Default</span><span class="tag">Free</span></div>
+            <h3>Ollama on your Mac</h3>
+            <p>The AI runs on your own Mac, so nothing leaves it. No daily limit, and it works offline once a model is downloaded.</p>
+          </div>
+          <div class="card ai-card" data-reveal>
+            <div class="ai-top"><span class="tag">Free models</span><span class="tag">Free key</span></div>
+            <h3>OpenRouter</h3>
+            <p>Paste a free key and CueVanta picks a fast free model. 50 requests a day, or 1,000 a day after a one-time $10 of credits.</p>
+          </div>
+          <div class="card ai-card" data-reveal>
+            <div class="ai-top"><span class="tag">Your key</span><span class="tag">Pay as you go</span></div>
+            <h3>Claude, ChatGPT or Gemini</h3>
+            <p>Already have an API key? Paste it in Settings. It's kept in your Mac's Keychain, and the provider bills you for what you use.</p>
+          </div>
+          <div class="card ai-card" data-reveal>
+            <div class="ai-top"><span class="tag">LM Studio</span><span class="tag">llama.cpp</span></div>
+            <h3>Your own server</h3>
+            <p>Point CueVanta at any OpenAI-compatible server, on this Mac or on another computer you run.</p>
+          </div>
+        </div>
+        <p class="section-note center">Switch in Settings › AI at any time. Whichever you pick, listening and transcription stay on your Mac. <a class="text-link" href="guide.html#ai">How to set each one up<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- 3. Works with your calls -->
+    <section class="band" aria-labelledby="calls-title">
+      <div class="container">
+        <h2 class="band-title" id="calls-title">If your Mac can hear the call, CueVanta can too</h2>
+        <ul class="pills" role="list">
+          <li>Zoom</li>
+          <li>Google Meet</li>
+          <li>Microsoft Teams</li>
+          <li>Webex</li>
+          <li>Slack huddles</li>
+          <li>FaceTime</li>
+          <li>Calls in any browser</li>
+        </ul>
+        <p class="band-note">CueVanta hears you through your microphone and everyone else through your Mac's own audio. It never joins the call, so nothing is added to the meeting.</p>
+      </div>
+    </section>
+
+    <!-- 4. In the call -->
+    <section class="section" aria-labelledby="moments-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">In the call</p>
+          <h2 class="h2" id="moments-title">Built for the moment <span class="tone">a question comes in.</span></h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card" data-reveal>
+            <span class="card-kicker">Knowledge</span>
+            <h3>A question about your own work</h3>
+            <p>“Walk me through a project on your resume.” Answers pull in the matching parts of your resume and the job description, so the details are your own.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="card-kicker">Analyze Screen · ⌥⌘G</span>
+            <h3>A coding problem on the screen</h3>
+            <p>Press ⌥⌘G and CueVanta reads the screen under the pointer, such as a coding problem or a slide, and answers it in the floating window.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="card-kicker">Answer Now · ⌥⌘↩</span>
+            <h3>A question you want answered now</h3>
+            <p>Answers start by themselves when the other side finishes a question. Press ⌥⌘↩ from any app to answer the latest one right away, or type your own.</p>
+          </div>
+        </div>
+        <p class="callout" data-reveal>The answer stays in view, <span class="tone">in a small window above your call.</span></p>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Set up once</p>
+          <h2 class="h2" id="how-title">Three steps, <span class="tone">then just start.</span></h2>
+          <p class="lead">Do this once, before your first call. After that, a new session takes a few clicks.</p>
+        </div>
+        <ol class="steps" role="list">
+          <li class="step" data-reveal>
+            <div class="step-text">
+              <span class="step-pill">Knowledge</span>
+              <h3>Add what your answers can draw on</h3>
+              <p>Import your resume and the job description as PDF, Word, text or Markdown, or write your own notes. CueVanta indexes them on your Mac, and each answer uses the parts that match the question.</p>
+            </div>
+            <figure class="shot">
+              <img src="assets/knowledge.png" width="1960" height="1280" loading="lazy" decoding="async" alt="CueVanta's Knowledge page with two items, a job description for a Senior iOS Engineer at Acme Travel and a resume, plus the New Note and Import buttons.">
+            </figure>
+          </li>
+          <li class="step" data-reveal>
+            <div class="step-text">
+              <span class="step-pill">Settings › AI</span>
+              <h3>Pick the AI that answers</h3>
+              <p>Ollama on your Mac is the default and costs nothing. Or paste a free OpenRouter key, your own Claude, ChatGPT or Gemini key, or the address of your own server.</p>
+            </div>
+            <figure class="shot">
+              <img src="assets/settings-openrouter.png" width="1120" height="1056" loading="lazy" decoding="async" alt="Settings, AI tab: the Provider menu set to OpenRouter (free models), a note on what is sent to the provider, and the first steps to get a free key.">
+            </figure>
+          </li>
+          <li class="step" data-reveal>
+            <div class="step-text">
+              <span class="step-pill">New Session</span>
+              <h3>Choose a profile, then Start Session</h3>
+              <p>Pick Job interview, a quiz profile or one of your own, and choose Short, Detailed, STAR or Technical. Join your call as usual, and glance at the floating window when a question comes.</p>
+            </div>
+            <figure class="shot shot-tall">
+              <img src="assets/new-session.png" width="1160" height="1640" loading="lazy" decoding="async" alt="The New Session sheet: the Job interview profile chosen, a job description and a resume ticked under Knowledge, STAR as the answer format, and the Start Session button.">
+            </figure>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Features -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Inside CueVanta</p>
+          <h2 class="h2" id="features-title">What you get <span class="tone">in version 1.0.4.</span></h2>
+          <p class="lead">All of it is in the download today, with nothing to unlock.</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 10v4M8 6v12M12 3v18M16 7v10M20 10v4"/></svg></span>
+            <h3>A live transcript of both sides</h3>
+            <p>You're “Me” from the microphone and everyone else is “Them” from your Mac's audio, transcribed on your Mac with WhisperKit.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 10h10M4 14h16M4 18h8"/></svg></span>
+            <h3>Answers in four formats</h3>
+            <p>Short, Detailed, STAR or Technical. Technical writes code only for a real coding problem. Switch any time with ⌥⌘T.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h4"/></svg></span>
+            <h3>Uses your resume and notes</h3>
+            <p>Answers draw on what you add to Knowledge, such as your resume and the job description, and show which documents they used.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/><path d="m10 8-2 2 2 2M14 8l2 2-2 2"/></svg></span>
+            <h3>Analyze Screen</h3>
+            <p>⌥⌘G reads the screen under the pointer, such as a coding problem, a multiple-choice question or a slide, and answers it.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.7 7 9.5 4.1-1.8 7-5.2 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Private on screen shares</h3>
+            <p>By default, CueVanta asks macOS to keep the floating window out of screen shares and recordings, where macOS allows. Test it in Setup before you rely on it.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></span>
+            <h3>Keyboard first</h3>
+            <p>Every main action has a shortcut that works from any app, from Answer Now (⌥⌘↩) to showing the window (⌥⌘O). Change any of them in Settings.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></svg></span>
+            <h3>Works offline with Ollama</h3>
+            <p>Once the speech model and an Ollama model are downloaded, CueVanta runs entirely on your Mac and works without an internet connection.</p>
+          </div>
+          <div class="card" data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12a8.5 8.5 0 1 0 2.5-6"/><path d="M3 4v4h4"/><path d="M12 8v4l3 2"/></svg></span>
+            <h3>History you can export</h3>
+            <p>Each session is saved with its transcript, answers, insights and a summary. Export it or copy it as Markdown.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Privacy -->
+    <section class="section" id="privacy" aria-labelledby="privacy-title">
+      <div class="container privacy-layout">
+        <div class="section-head">
+          <p class="eyebrow">Private by design</p>
+          <h2 class="h2" id="privacy-title">Built private. <span class="tone">No account, no tracking.</span></h2>
+          <p class="lead">Speech becomes text on your Mac, and only the AI you choose sees the conversation. With Ollama, that AI is on your Mac too.</p>
+          <div class="links-row">
+            <a class="text-link" href="privacy.html">Read the privacy policy<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <ul class="privacy-list" role="list">
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></span>
+            <h3>Transcribed on your Mac</h3>
+            <p>Your audio never leaves your Mac. Saving audio recordings is off unless you turn it on.</p>
+          </li>
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 3.9-5.5 7-5.5s5.8 1.9 7 5.5"/><path d="M4 4l16 16"/></svg></span>
+            <h3>No account</h3>
+            <p>Download, open and start. There's nothing to sign up for and nothing to sign in to.</p>
+          </li>
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 20v-6M12 20V9M18 20v-9"/><path d="M4 4l16 16"/></svg></span>
+            <h3>No tracking</h3>
+            <p>No analytics and no telemetry, in the app or on this site.</p>
+          </li>
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15" r="4"/><path d="m11 12 8.5-8.5M15.5 7.5 18 10M13.5 9.5l2 2"/></svg></span>
+            <h3>Keys in your Keychain</h3>
+            <p>API keys are kept in the macOS Keychain. Everything else stays in CueVanta's own folder on your Mac.</p>
+          </li>
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9-1.9 5.1-1.9-5.1-5.1-1.9 5.1-1.9z"/><path d="M19 16v4M17 18h4"/></svg></span>
+            <h3>Only your AI gets the text</h3>
+            <p>The transcript and matching notes go to the AI you picked, to write each answer. CueVanta has no server of its own that sees them.</p>
+          </li>
+          <li data-reveal>
+            <span class="icon-tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.7 7 9.5 4.1-1.8 7-5.2 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <h3>Kept out of screen shares, where macOS allows</h3>
+            <p>On by default, so your notes stay private while you present. Run the test in Setup to check it on your Mac.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. Comparison -->
+    <section class="section" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Side by side</p>
+          <h2 class="h2" id="compare-title">CueVanta next to <span class="tone">a typical cloud copilot.</span></h2>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="CueVanta compared with a typical cloud copilot" data-reveal>
+          <table class="compare">
+            <caption class="visually-hidden">CueVanta compared with a typical cloud copilot</caption>
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col" class="us">CueVanta</th>
+                <th scope="col">Typical cloud copilots</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Price</th>
+                <td class="us"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Free. AI costs depend on the provider you pick.</span></td>
+                <td class="them">A monthly subscription</td>
+              </tr>
+              <tr>
+                <th scope="row">Account needed</th>
+                <td class="us"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No</span></td>
+                <td class="them">Yes, to sign in</td>
+              </tr>
+              <tr>
+                <th scope="row">Where transcription happens</th>
+                <td class="us"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>On your Mac</span></td>
+                <td class="them">On the company's servers</td>
+              </tr>
+              <tr>
+                <th scope="row">Works offline</th>
+                <td class="us"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Yes, with Ollama</span></td>
+                <td class="them">No</td>
+              </tr>
+              <tr>
+                <th scope="row">Use your own AI or keys</th>
+                <td class="us"><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Yes: Ollama, OpenRouter, Claude, ChatGPT, Gemini or your own server</span></td>
+                <td class="them">Usually the service's own choice of model</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="section-note center">“Typical cloud copilot” describes the usual subscription service in general, not any one product.</p>
+      </div>
+    </section>
+
+    <!-- 9. Pricing -->
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Free</p>
+          <h2 class="h2" id="pricing-title">One plan, <span class="tone">and it's free.</span></h2>
+        </div>
+        <div class="price-card" data-reveal>
+          <h3 class="price-name"><span>Free</span><span class="price-dot" aria-hidden="true">·</span><span class="price-amount gradient-text">$0</span></h3>
+          <p class="price-sub">The whole app. No account, no trial and no subscription.</p>
+          <ul class="checks" role="list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>A live transcript of both sides</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Short, Detailed, STAR and Technical answers</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Knowledge from your resume and notes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Analyze Screen for coding problems</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Profiles for interviews, quizzes and meetings</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>History with Markdown export</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Global keyboard shortcuts</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>No telemetry</li>
+          </ul>
+          <p class="price-note">AI costs depend on the provider you pick. Ollama on your Mac is free, and OpenRouter has free models (50 requests a day, or 1,000 a day after a one-time $10 of credits). With your own Claude, ChatGPT or Gemini key, the provider bills you for what you use.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow">Good to know</p>
+          <h2 class="h2" id="faq-title">Questions <span class="tone">people ask first.</span></h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item" id="faq-free">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-free-a">Is CueVanta free?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-free-a">
+              <p>Yes. CueVanta costs nothing and needs no account. The AI you pick may cost money: Ollama on your Mac is free, OpenRouter has free models (50 requests a day, or 1,000 a day after a one-time $10 of credits), and with your own Claude, ChatGPT or Gemini key the provider bills you for what you use.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-macs">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-macs-a">Which Macs does it run on?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-macs-a">
+              <p>Macs with Apple Silicon (M1 or later) running macOS 14 Sonoma or later. Leave about 150 MB free for the speech model, plus about 2 GB for the llama3.2 model if you use Ollama. Intel Macs aren't supported, and there's no Windows version.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-join">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-join-a">Does CueVanta join my call?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-join-a">
+              <p>No. Nothing is added to the meeting. CueVanta hears you through your microphone and the other people through your Mac's audio, so it works with whatever call app you use on your Mac.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-share">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-share-a">What happens to the floating window when I share my screen?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-share-a">
+              <p>By default, CueVanta asks macOS to keep the floating window out of screen shares and recordings, so your notes, resume and answers stay private while you present. Whether that works depends on your macOS version and the meeting app, so run Hiding from Screen Sharing in Setup, make a test call, and share a single window when you can. You can turn this off in Settings › Overlay.</p>
+              <p>Please also read <a href="terms.html#responsible-use">Responsible use</a>.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-ai">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-ai-a">Which AI should I use?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-ai-a">
+              <p>If your Mac has room, start with Ollama: it's free, private and works offline once a model is downloaded. If you'd rather not install anything, OpenRouter's free models only need a free key. If you already pay for Claude, ChatGPT or Gemini, paste your own key. The <a href="guide.html#ai">guide</a> walks through each one.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-data">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-data-a">Where does my data go?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-data-a">
+              <p>Audio is transcribed on your Mac and never leaves it. Sessions, Knowledge and settings are stored on your Mac, and keys in the Keychain. To write an answer, the AI you chose gets the transcript, the matching Knowledge snippets and, when you analyze the screen, the text on it. With Ollama on your Mac, that stays on your Mac too. The <a href="privacy.html">privacy policy</a> has the details.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-warning">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-warning-a">Why does macOS warn me the first time?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-warning-a">
+              <p>CueVanta isn't notarized by Apple yet, so macOS can't check it and shows a warning the first time you open it. Close the message, then go to System Settings › Privacy &amp; Security, scroll down and click Open Anyway. On macOS 15 and later, the right-click Open shortcut no longer works. <a href="download.html#first-launch">See the steps</a>, and <a href="download.html#verify">check the download's SHA-256</a> if you like.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-updates">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-updates-a">How do updates work?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-updates-a">
+              <p>New versions are posted on the <a href="download.html#updates">download page</a>, and the <a href="changelog.html">changelog</a> says what changed. Quit CueVanta, open the new DMG and drag CueVanta into Applications, choosing Replace. Your sessions, Knowledge, settings and keys stay as they are.</p>
+            </div>
+          </div>
+          <div class="faq-item" id="faq-uninstall">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-uninstall-a">How do I uninstall it?<span class="faq-icon" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-uninstall-a">
+              <p>In CueVanta, open Settings › Data and click Delete All Data… to remove your sessions, Knowledge, settings and saved keys. Then quit CueVanta from its menu bar icon and drag it from Applications to the Trash. The <a href="download.html#uninstall">download page</a> has the full steps.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Closing download -->
+    <section class="section" aria-labelledby="closing-title">
+      <div class="container">
+        <div class="closing-card" data-reveal>
+          <div>
+            <p class="eyebrow">Download</p>
+            <h2 class="h2" id="closing-title">Try it before <span class="tone">your next call.</span></h2>
+          </div>
+          <div class="closing-side">
+            <p class="closing-text">Download CueVanta, pick your AI and run a test session first. No account, and nothing to pay.</p>
+            <a class="btn btn-primary btn-xl" href="https://github.com/Nagarjuna2997/Nagarjuna2997.github.io/releases/download/v1.0.4/CueVanta-1.0.4.dmg" download data-download="closing-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download for Mac</a>
+            <p class="caption"><span>Version 1.0.4</span>&nbsp;· <span>macOS 14 or later</span>&nbsp;· <span>Apple Silicon</span>&nbsp;· <span>9.3 MB</span></p>
+            <p class="dl-status" id="closing-dl" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <template id="download-next"><strong>Next:</strong> open <code>CueVanta-1.0.4.dmg</code> and drag CueVanta into Applications. The first time you open it, macOS shows a warning: <a href="download.html#first-launch">here's how to open it</a>.</template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+          <p>A free Mac app that transcribes both sides of your calls on your Mac and suggests what to say next.</p>
+        </div>
+        <nav class="footer-col" aria-label="Product">
+          <h2>Product</h2>
+          <ul role="list">
+            <li><a href="download.html">Download</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="changelog.html">Changelog</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal">
+          <h2>Legal</h2>
+          <ul role="list">
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="terms.html#responsible-use">Responsible use</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CueVanta</p>
+        <p>For macOS 14 or later on Apple Silicon.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

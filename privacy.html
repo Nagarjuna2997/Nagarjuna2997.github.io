@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · CueVanta</title>
+  <meta name="description" content="What CueVanta keeps on your Mac, what the AI you choose receives, the few other connections the app makes, and what this website collects (nothing beyond standard hosting logs).">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0A0C0F" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F6F8F9" media="(prefers-color-scheme: light)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CueVanta">
+  <meta property="og:title" content="CueVanta privacy policy">
+  <meta property="og:description" content="What stays on your Mac, and what the AI you choose receives.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html#how">How it works</a></li>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="index.html#privacy">Privacy</a></li>
+        <li><a href="index.html#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-nav" href="download.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download</a>
+        <details class="nav-menu">
+          <summary><span class="visually-hidden">Menu</span><svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></summary>
+          <ul class="nav-menu-list" role="list">
+            <li><a href="index.html#how">How it works</a></li>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#privacy">Privacy</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </details>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container center">
+        <img class="page-icon" src="assets/icon-256.png" width="96" height="96" alt="">
+        <h1 class="display-sm" id="page-title">Privacy policy</h1>
+        <p class="lead">CueVanta is built to keep your conversations on your Mac. This page says exactly what goes where.</p>
+        <p class="updated">Last updated <time datetime="2026-11-28">November 28, 2026</time> · Covers CueVanta 1.0.4 and this website</p>
+      </div>
+    </section>
+
+    <div class="page-body">
+      <div class="container narrow">
+        <div class="prose">
+
+          <div class="summary-box">
+            <h2>The short version</h2>
+            <ul>
+              <li>There's no account, and the app has no analytics or telemetry.</li>
+              <li>Your audio is transcribed on your Mac and never leaves it.</li>
+              <li>The AI you choose receives the text it needs to write answers. With Ollama on your Mac, nothing leaves your Mac.</li>
+              <li>API keys are kept in the macOS Keychain.</li>
+              <li>This website sets no cookies and runs no analytics or trackers.</li>
+            </ul>
+          </div>
+
+          <h2 id="who">Who this covers</h2>
+          <p>This policy covers the CueVanta app for Mac and this website. “We” means the makers of CueVanta. We don't run a server for the app, so we never receive your conversations, documents or keys.</p>
+
+          <h2 id="on-your-mac">What stays on your Mac</h2>
+          <ul>
+            <li><strong>Audio and transcription.</strong> Speech is turned into text on your Mac, so your audio never leaves it. Saving audio recordings is off by default; if you turn it on, the recordings stay on your Mac too.</li>
+            <li><strong>Your sessions and documents.</strong> Transcripts, answers, summaries, insights, Knowledge documents and their search index, profiles and settings are stored in CueVanta's own folder on your Mac. Settings › Data shows where.</li>
+            <li><strong>Your keys.</strong> API keys are kept in the macOS Keychain.</li>
+          </ul>
+
+          <h2 id="ai">What the AI you choose receives</h2>
+          <p>CueVanta sends text to the AI provider or server you pick in Settings › AI, and only to it:</p>
+          <ul>
+            <li><strong>With each answer:</strong> the transcript, the matching Knowledge snippets and, when you analyze the screen, the text read from it. Models that read images may also get the screenshot; turn off <strong>Send screenshots to models that can read images</strong> in Settings › AI to send only the text.</li>
+            <li><strong>After each session:</strong> the transcript, to write the summary. Turn off <strong>Summarize each session when it ends</strong> in Settings › Privacy to stop this.</li>
+          </ul>
+          <p>With Ollama on your Mac, or a server on your Mac, all of this stays on your Mac. With Claude, ChatGPT, Gemini or OpenRouter, or a server on another computer, it goes to that service and is handled under that service's own privacy policy.</p>
+          <p>OpenRouter passes each request to the company that runs the model. Some free models are run by companies that may keep what you send or use it to improve their AI, and your OpenRouter privacy settings decide which companies can receive it. For confidential calls, use Ollama.</p>
+
+          <h2 id="connections">Other connections the app makes</h2>
+          <p>Besides the AI you choose, CueVanta connects only to:</p>
+          <ul>
+            <li><strong>Hugging Face</strong>, to download the speech model the first time, and again if you pick a different model.</li>
+            <li><strong>Your Ollama server</strong>, which is usually on your Mac itself.</li>
+            <li><strong>GitHub</strong>, once a day, to see whether a newer version is out. Only the app's name and version are sent. Turn this off in Settings › General.</li>
+          </ul>
+          <p>Links you click in the app, such as a provider's page for creating a key, open in your web browser.</p>
+
+          <h2 id="screen-sharing">Screen sharing</h2>
+          <p>By default, CueVanta asks macOS to leave the floating window out of screen shares, recordings and screenshots, so your notes and answers stay private while you present. Whether that works depends on your macOS version and on how the other app captures the screen, so test it with Hiding from Screen Sharing in Setup before you rely on it. You can turn it off in Settings › Overlay.</p>
+
+          <h2 id="delete">Deleting your data</h2>
+          <p>In Settings › Data, <strong>Delete All Data…</strong> removes everything CueVanta has stored on your Mac: settings, sessions with their transcripts, answers, summaries and any audio recordings, profiles, Knowledge and its search index, and the API keys in your Keychain. You can also remove the downloaded speech models. This can't be undone. Files you imported from elsewhere on your Mac stay where they were, and so do the permissions you granted in System Settings.</p>
+          <p>Anything already sent to a cloud AI provider is kept or deleted under that provider's own policy.</p>
+
+          <h2 id="website">This website</h2>
+          <p>This site is plain pages. It sets no cookies, runs no analytics, ads or trackers, and loads nothing from other companies. The company that hosts it may keep standard server logs, such as IP addresses and the pages requested, to run and protect the site. The Copy button on the download page uses your browser's clipboard only when you click it.</p>
+
+          <h2 id="changes">Changes to this policy</h2>
+          <p>If this policy changes, we'll update this page and the date at the top.</p>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img src="assets/icon-64.png" width="30" height="30" alt="">CueVanta</a>
+          <p>A free Mac app that transcribes both sides of your calls on your Mac and suggests what to say next.</p>
+        </div>
+        <nav class="footer-col" aria-label="Product">
+          <h2>Product</h2>
+          <ul role="list">
+            <li><a href="download.html">Download</a></li>
+            <li><a href="guide.html">Guide</a></li>
+            <li><a href="changelog.html">Changelog</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal">
+          <h2>Legal</h2>
+          <ul role="list">
+            <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+            <li><a href="terms.html">Terms</a></li>
+            <li><a href="terms.html#responsible-use">Responsible use</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CueVanta</p>
+        <p>For macOS 14 or later on Apple Silicon.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
