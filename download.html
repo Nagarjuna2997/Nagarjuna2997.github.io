@@ -51,7 +51,7 @@
         <h1 class="display-sm" id="page-title">Download CueVanta <span class="tone">for Mac.</span></h1>
         <p class="lead">Free, with no account. Version 1.0.4 for Macs with Apple Silicon running macOS 14 or later.</p>
         <div class="cta-row">
-          <a class="btn btn-primary btn-xl" href="https://github.com/Nagarjuna2997/CueVanta/releases/download/v1.0.4/CueVanta-1.0.4.dmg" download data-download="page-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download for Mac</a>
+          <a class="btn btn-primary btn-xl" href="https://github.com/Nagarjuna2997/Nagarjuna2997.github.io/releases/download/v1.0.4/CueVanta-1.0.4.dmg" download data-download="page-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download for Mac</a>
         </div>
         <p class="caption"><span>Version 1.0.4</span>&nbsp;· <span>macOS 14 or later</span>&nbsp;· <span>Apple Silicon</span>&nbsp;· <span>9.3 MB</span></p>
         <p class="dl-status" id="page-dl" role="status"></p>
@@ -113,7 +113,7 @@
             <li><strong>Download CueVanta-1.0.4.dmg.</strong><p>Use the Download for Mac button at the top of this page.</p></li>
             <li><strong>Open it and drag CueVanta into Applications.</strong></li>
             <li><strong>Open CueVanta from Applications.</strong><p>The first time, macOS shows a warning. The next section shows what to do.</p></li>
-            <li><strong>Follow the welcome guide.</strong><p>It asks for two permissions and helps you choose your AI.</p></li>
+            <li><strong>Follow the welcome guide.</strong><p>It asks for two permissions and tells you where to choose your AI: Settings › AI. The <a href="guide.html#ai">guide</a> walks through each choice.</p></li>
           </ol>
         </section>
 
@@ -124,7 +124,7 @@
             <ol class="num-steps compact" role="list">
               <li>Open <strong>System Settings › Privacy &amp; Security</strong> and scroll down.</li>
               <li>Next to the message about CueVanta, click <strong>Open Anyway</strong>, then confirm. macOS may ask for your password.</li>
-              <li>CueVanta opens. You only need to do this once.</li>
+              <li>CueVanta opens. You need to do this once for each version you download.</li>
             </ol>
             <p>On macOS 14 Sonoma, you can also right-click CueVanta in Applications and choose Open. On macOS 15 and later that shortcut no longer works, so use Open Anyway.</p>
           </div>
@@ -146,6 +146,7 @@
           </div>
           <div class="prose">
             <p>The welcome guide asks for both the first time you open CueVanta, and you can find them later in Setup. After you turn on Screen &amp; System Audio Recording in System Settings, click Quit &amp; Reopen when macOS asks. The <a href="guide.html#permissions">guide</a> has more.</p>
+            <p>On macOS 15 and later, if your AI server is on another computer, allow Local Network access when macOS asks.</p>
           </div>
         </section>
 
@@ -158,6 +159,7 @@
             <li>Download the new DMG from this page.</li>
             <li>Quit CueVanta: click its menu bar icon and choose Quit CueVanta.</li>
             <li>Open the DMG, drag CueVanta into Applications and choose <strong>Replace</strong>.</li>
+            <li>Open CueVanta from Applications. The first time you open a new version, macOS warns again: use Open Anyway as in <a href="#first-launch">The first time you open it</a>.</li>
           </ol>
           <p class="tip">Your sessions, Knowledge, settings and saved keys stay as they are.</p>
         </section>
@@ -169,7 +171,7 @@
             <li><strong>Quit CueVanta.</strong><p>Click its menu bar icon and choose Quit CueVanta.</p></li>
             <li><strong>Drag CueVanta from Applications to the Trash.</strong></li>
           </ol>
-          <p class="tip">Optional: remove CueVanta from Microphone and Screen &amp; System Audio Recording in System Settings › Privacy &amp; Security. Ollama is a separate app; remove it on its own if you no longer need it.</p>
+          <p class="tip">Optional: in System Settings › Privacy &amp; Security, select CueVanta under Screen &amp; System Audio Recording and click −, and turn it off under Microphone. To clear both entries at once, run <code>tccutil reset All nagagarjuna2997.CueVanta</code> in Terminal before you move CueVanta to the Trash. Ollama is a separate app; remove it on its own if you no longer need it.</p>
         </section>
 
         <aside class="coming" aria-labelledby="coming-title">
